@@ -1,0 +1,12 @@
+{
+    "NODE_A": {
+        "node": "NODE_A",
+        "signal": 44,
+        "bandwidth": 52
+    },
+    "NODE_B": {
+        "node": "NODE_B",
+        "signal": 50,
+        "bandwidth": 61
+    }
+}
